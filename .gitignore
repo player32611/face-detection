@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# IDE
+.idea/
+
+# 数据与模型产物（大文件/生成文件）
+checkpoints/
+logs/
+data/
+outputs/
+results/
+
+# 报告编辑临时脚本（非项目代码）
+tools/build_report.py
+tools/condense_front.py
+tools/fill_results.py
+tools/fix_numbering.py
+tools/fix_report.py
+tools/make_figure.py

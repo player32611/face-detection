@@ -1,0 +1,11 @@
+numpy>=2.0,<3.0
+opencv-python>=4.10
+Pillow>=11.0
+matplotlib>=3.9
+PyYAML>=6.0
+tqdm>=4.66
+pandas>=2.2
+scikit-learn>=1.5
+gradio>=5.0
+torch
+pytest>=8.0
